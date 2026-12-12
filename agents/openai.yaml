@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mr Crabs"
+  short_description: "Оплата, учёт и модель до первой выручки"
+  default_prompt: "Используй $mr-crabs и доведи проект до первой оплаты: один рельс, книга учёта, модель и план на семь дней."
